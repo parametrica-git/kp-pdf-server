@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T06:52:02.543Z",
+  "updated": "2026-12-01T15:45:22.136Z",
   "version": 1,
   "sites": {
     "kz": {
@@ -25,6 +25,10 @@
       "planner": true,
       "airport": "LHR",
       "city": "London"
+    },
+    "us": {
+      "mode": "dap",
+      "planner": true
     }
   },
   "models": {
@@ -1369,6 +1373,25 @@
         "de": 18224,
         "di2": 15638,
         "de2": 17854
+      }
+    }
+  },
+  "fromDlv": {
+    "RUS": {
+      "contour": {
+        "art": "L2.1",
+        "i": 699,
+        "e": 815
+      },
+      "radial": {
+        "art": "Gi-6.3",
+        "i": 1929,
+        "e": 2265
+      },
+      "slicing": {
+        "art": "FL1.266",
+        "i": 807,
+        "e": 957
       }
     }
   }
