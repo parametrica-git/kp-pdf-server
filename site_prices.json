@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:45:22.136Z",
+  "updated": "2026-12-01T15:47:03.504Z",
   "version": 1,
   "sites": {
     "kz": {
@@ -7,7 +7,7 @@
       "planner": true
     },
     "ru": {
-      "mode": "from",
+      "mode": "from_dlv",
       "planner": true
     },
     "org": {
