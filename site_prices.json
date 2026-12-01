@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:47:03.504Z",
+  "updated": "2026-12-01T15:55:07.762Z",
   "version": 1,
   "sites": {
     "kz": {
@@ -28,7 +28,8 @@
     },
     "us": {
       "mode": "dap",
-      "planner": true
+      "planner": true,
+      "applied": "item"
     }
   },
   "models": {
