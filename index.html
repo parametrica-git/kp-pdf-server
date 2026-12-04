@@ -1131,9 +1131,9 @@ html.pdf-exporting .kt input[type="number"] { -moz-appearance: textfield; }
             <label>Курс USD→<span id="fx-rate-cur">KZT</span> <span id="fx-info" class="fx-info"></span></label>
             <div class="fx-row">
               <input type="number" id="kp-rate" value="500" min="1" step="0.0001" oninput="onRateInput()">
-              <button type="button" class="fx-btn" id="fx-refresh" onclick="refreshFxRate()" title="Обновить курс (как на Wix — источник XE)">↻</button>
+              <button type="button" class="fx-btn" id="fx-refresh" onclick="refreshFxRate()" title="Взять курс дня из хаба (тот же, что на сайте и в планировщике)">↻</button>
             </div>
-            <label class="fx-auto"><input type="checkbox" id="opt-fxauto" checked onchange="onFxAutoToggle()"> авто-курс как на Wix (XE)</label>
+            <label class="fx-auto"><input type="checkbox" id="opt-fxauto" checked onchange="onFxAutoToggle()"> авто-курс: курс дня хаба (как на сайте)</label>
           </div>
         </div>
         <!-- «Упаковка и транспортные расходы» и «Монтаж»: галочки показа строк + суммы.
@@ -1721,7 +1721,7 @@ function activeArts() {
 function scCollOf(art) { return (PRODS[art] && PRODS[art].collection) || 'other'; }
 function scThumbSrc(art) {
   const p = PRODS[art]; if (!p) return '';
-  const fn = BANNER_PICKS[art] || (p.images || [])[0] || '';
+  const fn = BANNER_PICKS[art] || BANNER_PICKS[imgKey(art)] || (p.images || [])[0] || '';   // у копии — кадр модели-источника
   return fn ? imgSrc(p, fn) : '';
 }
 function cssEsc(s) { return (window.CSS && CSS.escape) ? CSS.escape(s) : String(s).replace(/"/g, '\\"'); }
@@ -1863,8 +1863,8 @@ function scUpdateCounts() {
   const a = document.getElementById('sc-cnt'); if (a) a.textContent = 'выбрано: ' + n;
   const b = document.getElementById('sc-foot-cnt'); if (b) b.textContent = n;
   // сумма всех отмеченных в данный момент
-  let sumUSD = 0; arts.forEach(i => { sumUSD += priceOfKP(PRODS[i.article], i.priceType) * (i.qty || 1); });
-  const s = document.getElementById('sc-sum'); if (s) s.textContent = n ? ('· на сумму ' + fmtMoney(sumUSD)) : '';
+  let sumCur = 0; arts.forEach(i => { sumCur += curAmount(priceOfKP(PRODS[i.article], i.priceType)) * (i.qty || 1); });   // сумма показанных цен
+  const s = document.getElementById('sc-sum'); if (s) s.textContent = n ? ('· на сумму ' + fmtCur(sumCur) + ' ' + getCurr()) : '';
   // «2 модели на странице» — недоступно, пока не выбрано ≥2 моделей
   const up = document.getElementById('opt-2up');
   if (up) { up.disabled = n < 2; if (n < 2) up.checked = false; const lab = up.closest('label'); if (lab) lab.style.opacity = n < 2 ? '0.45' : ''; }
@@ -2021,10 +2021,11 @@ function syncPkgMountFields() {
   const tariff = wixTariffUSD(kpSubtotalUSD(kp.items));
   const pkgEff = (d.pkgUSD != null) ? d.pkgUSD : tariff;
   const mEff = (d.mountUSD != null) ? d.mountUSD : tariff;
-  const disp = usd => withKpCurr(kp, () => priceDisplayStr(usd));   // в валюте ЭТОГО КП
+  // в валюте ЭТОГО КП: вписанная сумма — как вписали, авто — по шагу валюты (как в таблице)
+  const disp = (usd, typed) => withKpCurr(kp, () => { const t = typedCur(typed); return t != null ? String(t) : priceDisplayStr(usd); });
   const pkgOn = d.pkgOn !== false, mntOn = d.mountOn !== false;
-  if (pkgF && document.activeElement !== pkgF) pkgF.value = disp(pkgEff);
-  if (mF && document.activeElement !== mF) mF.value = disp(mEff);
+  if (pkgF && document.activeElement !== pkgF) pkgF.value = disp(pkgEff, d.pkgUSD != null ? d.pkgCur : null);
+  if (mF && document.activeElement !== mF) mF.value = disp(mEff, d.mountUSD != null ? d.mountCur : null);
   if (pkgC) pkgC.checked = pkgOn;
   if (mC) mC.checked = mntOn;
   pkgF && (pkgF.disabled = !pkgOn);
@@ -2033,8 +2034,14 @@ function syncPkgMountFields() {
   var dl = document.getElementById('kp-delivery'); if (dl) { dl.disabled = !pkgOn; dl.closest('.field') && (dl.closest('.field').style.opacity = pkgOn ? '' : '0.4'); }
   var md = document.getElementById('kp-mountdays'); if (md) { md.disabled = !mntOn; md.closest('.field') && (md.closest('.field').style.opacity = mntOn ? '' : '0.4'); }
 }
-function onPkgInput() { const kp = activeKpObj(); if (!kp) return; kp.data.pkgUSD = amountDisplayToUSD(document.getElementById('kp-pkg').value); render(); }
-function onMountInput() { const kp = activeKpObj(); if (!kp) return; kp.data.mountUSD = amountDisplayToUSD(document.getElementById('kp-mount').value); render(); }
+// вписанная сумма → {v, c}: число в валюте, как вписали (смена курса дня его не трогает); пусто — null
+function typedAmount(text) {
+  const s0 = String(text == null ? '' : text).replace(/[^\d.,-]/g, '').replace(',', '.');
+  const v = parseFloat(s0);
+  return (s0 === '' || s0 === '-' || isNaN(v)) ? null : { v: v, c: getCurr() };
+}
+function onPkgInput() { const kp = activeKpObj(); if (!kp) return; const t = document.getElementById('kp-pkg').value; kp.data.pkgUSD = amountDisplayToUSD(t); kp.data.pkgCur = typedAmount(t); render(); }
+function onMountInput() { const kp = activeKpObj(); if (!kp) return; const t = document.getElementById('kp-mount').value; kp.data.mountUSD = amountDisplayToUSD(t); kp.data.mountCur = typedAmount(t); render(); }
 
 function formNewKP() {
   if (!isAnySel()) { alert('Сначала отметьте модели в витрине.'); return; }
@@ -2269,65 +2276,83 @@ function withKpCurr(kp, fn) {
   try { return fn(); } finally { CUR_CTX = prev; }
 }
 
-// ===== КУРСЫ USD→валюта КАК НА WIX (источник XE, обновление раз в сутки) =====
-// KZT берём из kp_assets/fx_rate.json (точный курс Wix за сегодня) или с рынка; RUB/EUR/CHF — с рынка (≈XE).
+// ===== КУРС ДНЯ — ИЗ ХАБА: один на хаб, КП, планировщик и сайты =====
+// Источник один — хаб (/fx): курс Wix/XE, который хаб сверяет 2 раза в день (утром и после обеда) и
+// публикует целиком (version). Хаб не ответил (просыпается после деплоя) — его же копия рядом с генератором
+// (kp_assets/fx_rate.json: хаб пишет её одновременно с сайтом .kz), затем последний полученный курс.
+// Рыночных курсов нет: они расходились с сайтом. Генератор переспрашивает хаб сразу после его очередной
+// сверки (nextCheckAt) и при возврате на вкладку: сменилась версия — все КП с «авто-курсом» пересчитываются.
 let FX_RATES = { KZT: null, RUB: null, EUR: null, CHF: null };   // USD → валюта
-let FX = { source: '', date: '' };
-
-async function fetchLiveRates() {
-  try { const r = await fetch('https://open.er-api.com/v6/latest/USD'); if (r.ok) { const j = await r.json(); if (j && j.rates) return j.rates; } } catch (e) {}
-  try { const r2 = await fetch('https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json'); if (r2.ok) { const j2 = await r2.json(); if (j2 && j2.usd) return { KZT:j2.usd.kzt, RUB:j2.usd.rub, EUR:j2.usd.eur, CHF:j2.usd.chf }; } } catch (e) {}
-  return null;
+let FX = { source: '', date: '', at: '', version: '', stale: false, next: 0, asked: 0 };
+let FX_ROUND = null;                                              // шаги округления по валютам — из хаба вместе с курсом
+const HUB_FX = 'https://parametrica-hub.onrender.com/fx';
+const FX_LS = 'kp_fx_last';
+function fxAdopt(j, source) {
+  const R = j && j.rates;
+  if (!R || !(+R.KZT > 0)) return false;
+  ['KZT', 'RUB', 'EUR', 'CHF'].forEach(c => { if (+R[c] > 0) FX_RATES[c] = +R[c]; });
+  if (j.round && typeof j.round === 'object') FX_ROUND = j.round;
+  const at = j.publishedAt || j.updated || j.fetchedAt || j.date || '';
+  FX = { source: source, date: String(at).slice(0, 10), at: String(at), version: String(j.version || ''), stale: source !== 'хаб',
+    next: Date.parse(j.nextCheckAt || '') || 0, asked: FX.asked };
+  try { localStorage.setItem(FX_LS, JSON.stringify({ rates: R, round: j.round || null, publishedAt: at, version: j.version || '' })); } catch (e) {}
+  return true;
 }
-const HUB_FX = 'https://parametrica-hub.onrender.com/fx';   // живые курсы Wix (автономно, ежечасно)
+async function fxFetch(url, ms) {
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms);
+  try { const r = await fetch(url, { cache: 'no-store', signal: ctl.signal }); return r.ok ? await r.json() : null; }
+  catch (e) { return null; } finally { clearTimeout(t); }
+}
 async function loadFxRate(force) {
-  const today = new Date().toISOString().slice(0, 10);
-  // 0) ЖИВЫЕ курсы Wix из хаба — основной источник (тот же, что у сайта .biz). Таймаут 8с на случай холодного хаба.
-  try {
-    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 8000);
-    const r = await fetch(HUB_FX, { cache: 'no-store', signal: ctl.signal }); clearTimeout(t);
-    if (r.ok) {
-      const j = await r.json(), H = j && j.rates;
-      if (H && +H.KZT) {
-        FX_RATES.KZT = +H.KZT; FX_RATES.RUB = +H.RUB || FX_RATES.RUB;
-        FX_RATES.EUR = +H.EUR || FX_RATES.EUR; FX_RATES.CHF = +H.CHF || FX_RATES.CHF;
-        FX = { source: 'Wix/XE live', date: (j.fetchedAt || today).slice(0, 10) };
-        applyFxRate(force); return;
-      }
-    }
-  } catch (e) {}
-  // 1) снимок fx_rate.json (Wix) — фолбэк, если хаб недоступен
-  let wix = null;
-  try { const r = await fetch('kp_assets/fx_rate.json?ts=' + new Date().getTime()); if (r.ok) wix = await r.json(); } catch (e) {}
-  // ИСТОЧНИК ИСТИНЫ — Wix-курсы всех валют из fx_rate.json (объект rates). Рынок — только запасной.
-  const R = wix && wix.rates;
-  if (R && +R.KZT) {
-    FX_RATES.KZT = +R.KZT || FX_RATES.KZT;
-    FX_RATES.RUB = +R.RUB || FX_RATES.RUB;
-    FX_RATES.EUR = +R.EUR || FX_RATES.EUR;
-    FX_RATES.CHF = +R.CHF || FX_RATES.CHF;
-    FX = { source: 'Wix/XE', date: (wix.date || today) };
-    applyFxRate(force); return;
-  }
-  // фолбэк (старый формат usd_kzt за сегодня + рыночные курсы)
-  const seedKzt = (wix && (wix.date || '').slice(0,10) === today && +wix.usd_kzt) ? +wix.usd_kzt : null;
-  const live = await fetchLiveRates();
-  const pick = (o, A, a) => { const v = o ? (o[A] != null ? o[A] : o[a]) : null; return v ? +v : null; };
-  if (live) {
-    FX_RATES.KZT = seedKzt || pick(live,'KZT','kzt') || FX_RATES.KZT;
-    FX_RATES.RUB = pick(live,'RUB','rub') || FX_RATES.RUB;
-    FX_RATES.EUR = pick(live,'EUR','eur') || FX_RATES.EUR;
-    FX_RATES.CHF = pick(live,'CHF','chf') || FX_RATES.CHF;
-    FX = { source: seedKzt ? 'Wix/XE' : 'рыночный ≈XE', date: today };
-  } else if (seedKzt) { FX_RATES.KZT = seedKzt; FX = { source: 'Wix/XE', date: today }; }
+  FX.asked = Date.now();
+  let ok = fxAdopt(await fxFetch(HUB_FX, 8000), 'хаб');
+  if (!ok) ok = fxAdopt(await fxFetch('kp_assets/fx_rate.json?ts=' + Date.now(), 8000), 'копия хаба');
+  if (!ok) { try { ok = fxAdopt(JSON.parse(localStorage.getItem(FX_LS) || 'null'), 'последний полученный'); } catch (e) {} }
   applyFxRate(force);
+  fxPlan();
+}
+// сразу после очередной сверки хаба и при возврате на вкладку: новая версия курса — пересчитать все КП с авто-курсом
+async function fxCheck() {
+  FX.asked = Date.now();
+  const j = await fxFetch(HUB_FX, 15000);
+  if (!(j && j.rates && +j.rates.KZT > 0)) { fxPlan(); return; }
+  const changed = String(j.version || '') !== FX.version || FX.stale;
+  fxAdopt(j, 'хаб');
+  if (changed) fxApplyAll(); else updateFxInfo();
+  fxPlan();
+}
+// когда переспросить хаб: через 2 минуты после его следующей сверки; хаб не ответил — через 30 с, 1,5 и 5 минут
+let FX_T = null, FX_RETRY = 0;
+function fxPlan() {
+  if (FX_T) clearTimeout(FX_T);
+  let wait;
+  if (FX.stale) wait = [30000, 90000, 300000][Math.min(FX_RETRY++, 2)];
+  else { FX_RETRY = 0; wait = FX.next > Date.now() ? FX.next - Date.now() + 120000 : 3600000; }
+  FX_T = setTimeout(fxCheck, Math.min(wait, 2147000000));
+}
+function fxApplyAll() {
+  if (typeof saveActiveKp === 'function') saveActiveKp();
+  KPS.forEach(kp => {
+    const d = kp.data || (kp.data = {});
+    if (d.fxAuto === false) return;                               // курс вписан вручную — этот КП держит свой
+    const c = d.curr || 'KZT';
+    if (c !== 'USD' && FX_RATES[c] > 0) d.rate = FX_RATES[c];
+  });
+  applyFxRate(false);
+  if (typeof flashStatus === 'function' && FX_RATES.KZT) flashStatus('Курс дня из хаба: ' + (Math.round(FX_RATES.KZT * 100) / 100) + ' ₸ за $');
+}
+if (!isExportMode()) {
+  // вернулись на вкладку (или компьютер проснулся) — свериться с хабом, если давно не спрашивали
+  const fxBack = () => { if (!document.hidden && Date.now() - FX.asked > 10 * 60000) fxCheck(); };
+  document.addEventListener('visibilitychange', fxBack);
+  window.addEventListener('focus', fxBack);
 }
 function applyFxRate(force) {                         // подставить авто-курс выбранной валюты в поле
   const auto = document.getElementById('opt-fxauto');
   const el = document.getElementById('kp-rate');
   const curr = getCurr();
   const r = (curr === 'USD') ? null : FX_RATES[curr];
-  if (r && el && (force || (auto && auto.checked))) el.value = Math.round(r * 1e6) / 1e6;
+  if (r && el && (force || (auto && auto.checked))) el.value = r;   // курс дня как есть, без обрезки: суммы — те же, что на сайте
   updateFxInfo();
   render();
 }
@@ -2337,7 +2362,11 @@ function onRateInput() { const a = document.getElementById('opt-fxauto'); if (a)
 function updateFxInfo() {
   const s = document.getElementById('fx-info'); if (!s) return;
   const a = document.getElementById('opt-fxauto');
-  s.textContent = (a && a.checked && FX.source) ? ('· ' + FX.source + ' ' + FX.date) : '· вручную';
+  let when = FX.date;
+  try { if (FX.at) when = new Date(FX.at).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) {}
+  s.textContent = (a && a.checked && FX.source) ? ('· курс дня, ' + FX.source + (when ? ', с ' + when : '')) : '· вручную';
+  s.style.color = (a && a.checked && FX.stale) ? '#e0a050' : '';
+  s.title = (a && a.checked && FX.stale) ? 'Хаб не ответил — взят его же курс из копии; как только хаб ответит, курс обновится сам' : '';
   const lab = document.getElementById('fx-rate-cur'); if (lab) lab.textContent = getCurr();
 }
 // набор валют зависит от производителя: ИП — KZT/USD; ТОО — +RUB/EUR/CHF
@@ -2428,11 +2457,11 @@ function onEntityChange() { buildCurrOptions(); onCurrChange(); }
   function apply() {
     const kp = (typeof activeKpObj === 'function') ? activeKpObj() : null;
     const opt = document.getElementById('opt-pkg');
-    if (d.method === 'pickup') { if (kp) kp.data.pkgUSD = 0; if (opt) opt.checked = false; }
+    if (d.method === 'pickup') { if (kp) { kp.data.pkgUSD = 0; kp.data.pkgCur = null; } if (opt) opt.checked = false; }
     else if (d.status === 'ok') {
-      if (kp) kp.data.pkgUSD = Math.round(d.deliveryUsd);
+      if (kp) { kp.data.pkgUSD = Math.round(d.deliveryUsd); kp.data.pkgCur = null; }   // расчёт хаба в $ — в валюте КП по шагу, как цены
       if (opt) opt.checked = true;
-      const pf = document.getElementById('kp-pkg'); if (pf) { const cur = (typeof getCurr === 'function') ? getCurr() : 'KZT'; const rate = cur === 'USD' ? 1 : ((typeof FX_RATES !== 'undefined' && FX_RATES[cur]) || 1); pf.value = Math.round(d.deliveryUsd * rate); }
+      const pf = document.getElementById('kp-pkg'); if (pf) pf.value = (typeof priceDisplayStr === 'function') ? priceDisplayStr(Math.round(d.deliveryUsd)) : Math.round(d.deliveryUsd);
     }
     if (typeof render === 'function') render();
     renderStatus();
@@ -2469,7 +2498,7 @@ function onEntityChange() { buildCurrOptions(); onCurrChange(); }
     const x = document.getElementById('deliv-exw-country'); if (x) x.onchange = () => { d.exwCountry = x.value; calcExw(); };
     const ot = document.getElementById('opt-oldtariff'); if (ot) ot.onchange = () => {
       const kp = (typeof activeKpObj === 'function') ? activeKpObj() : null, opt = document.getElementById('opt-pkg');
-      if (ot.checked) { if (kp) kp.data.pkgUSD = null; if (opt) opt.checked = true; }   // null → render применит старый тариф wixTariffUSD (по стоимости)
+      if (ot.checked) { if (kp) { kp.data.pkgUSD = null; kp.data.pkgCur = null; } if (opt) opt.checked = true; }   // null → render применит старый тариф wixTariffUSD (по стоимости)
       if (typeof render === 'function') render(); renderStatus();
     };
     renderStatus();
@@ -2749,7 +2778,17 @@ function setKpLang(lang) {   // переключатель языка докум
   if (typeof scheduleAutosave === 'function') scheduleAutosave();
 }
 
+// Модель, чьи фото показываем. Копии из базы хаба (нестандартный размер, «в наличии»: custom + images_from)
+// своих рендеров не имеют — фото, выбор кадров и зум берутся у модели-источника, как в хабе, на сайтах и в фидах.
+function imgSource(p) {
+  let cur = p, guard = 0;
+  while (cur && cur.images_from && cur.images_from !== cur.article && PRODS[cur.images_from] && guard++ < 10) cur = PRODS[cur.images_from];
+  return cur || p;
+}
+const imgKey = art => { const p = PRODS[art]; return p ? imgSource(p).article : art; };
 function imgSrc(p, filename) {
+  const src = imgSource(p);
+  if (src && src !== p) return imgSrc(src, filename);   // копия — рендеры модели-источника
   // Свои модели живут только в памяти (фото — data-URI в window.__PHOTO), файлов у них нет.
   // Проверяем карту ПЕРЕД путём к папке; строка ниже остаётся дословной — её подменяет build_offline.py.
   const inMem = window.__PHOTO && window.__PHOTO[p.article + '|' + filename];
@@ -2812,9 +2851,9 @@ function priceOfKP(p, priceType) {
 function toUSDfromDisplay(val) {
   return val / getRate();   // getRate() = USD→текущая валюта (USD→1)
 }
-function priceDisplayStr(usd) {
-  const v = usd * getRate(), c = getCurr();
-  return (c === 'KZT' || c === 'RUB') ? String(Math.round(v)) : String(+v.toFixed(2));
+// цена для поля ввода: каталожная — по шагу валюты (как в таблице и на сайте); exact — вписанная вручную, как есть
+function priceDisplayStr(usd, exact) {
+  return String(exact ? curExact(usd) : curAmount(usd));
 }
 const MAT_DEFAULT_RU = 'фанера березовая ФСФ 23-26мм., масло «тик»';
 const ASM_DEFAULT_RU = 'в разборе';
@@ -2885,7 +2924,7 @@ function findKpItem(id) { for (const k of KPS) { const r = k.items.find(i => i.i
 function findKpOf(id) { return KPS.find(k => k.items.some(i => i.id === id)) || null; }
 function tbSetBench(id, art) {
   const r = findKpItem(id); if (!r) return;
-  r.article = art || ''; r.customPrice = null; r.customDesc = null;
+  r.article = art || ''; r.customPrice = null; r.customCur = null; r.customRound = false; r.customDesc = null;
   const kp = findKpOf(id);
   if (art && !r.typeLabel) r.typeLabel = 'тип ' + (kp ? kp.items.filter(i => i.article === art).length : 1);
   render();
@@ -2893,7 +2932,7 @@ function tbSetBench(id, art) {
 function tbSetType(id, t) {
   const r = findKpItem(id); if (!r) return;
   r.priceType = t;
-  if (PRODS[r.article]) r.customPrice = null;   // сброс оверрайда цены только для моделей (у ручной строки цена вписана вручную)
+  if (PRODS[r.article]) { r.customPrice = null; r.customCur = null; r.customRound = false; }   // сброс оверрайда цены только для моделей (у ручной строки цена вписана вручную)
   render();
 }
 function tbSetQty(id, q) {
@@ -2904,6 +2943,9 @@ function tbSetPrice(id, disp) {
   // цену вписывают в валюте того КП, где стоит строка — пересчёт по ЕГО курсу
   const kp = findKpOf(id);
   r.customPrice = (disp === '' || disp == null) ? null : withKpCurr(kp, () => toUSDfromDisplay(+disp));
+  // вписанную сумму помним в её валюте: смена курса дня её не трогает
+  r.customCur = r.customPrice == null ? null : { v: +disp, c: kpCurrCtx(kp).curr };
+  r.customRound = false;
   render();
 }
 function tbSetDesc(id, text) {
@@ -2947,8 +2989,8 @@ function amountDisplayToUSD(text) {
 }
 // ручная правка сумм «Упаковка и транспортные расходы» / «Монтаж» (хранится на КП; пусто → авто-тариф)
 // Сумму вписывают в валюте того КП, в таблице которого стоит поле, — считаем по ЕГО курсу.
-function tbSetKpPkg(kpNum, text) { const kp = KPS.find(k => String(k.num) === String(kpNum)); if (!kp) return; kp.data = kp.data || {}; kp.data.pkgUSD = withKpCurr(kp, () => amountDisplayToUSD(text)); render(); }
-function tbSetKpMount(kpNum, text) { const kp = KPS.find(k => String(k.num) === String(kpNum)); if (!kp) return; kp.data = kp.data || {}; kp.data.mountUSD = withKpCurr(kp, () => amountDisplayToUSD(text)); render(); }
+function tbSetKpPkg(kpNum, text) { const kp = KPS.find(k => String(k.num) === String(kpNum)); if (!kp) return; kp.data = kp.data || {}; kp.data.pkgUSD = withKpCurr(kp, () => amountDisplayToUSD(text)); kp.data.pkgCur = withKpCurr(kp, () => typedAmount(text)); render(); }
+function tbSetKpMount(kpNum, text) { const kp = KPS.find(k => String(k.num) === String(kpNum)); if (!kp) return; kp.data = kp.data || {}; kp.data.mountUSD = withKpCurr(kp, () => amountDisplayToUSD(text)); kp.data.mountCur = withKpCurr(kp, () => typedAmount(text)); render(); }
 // скидка правится в таблице конкретного КП — пишем в НЕГО, а не в активный
 function tbSetDiscPct(v, kpNum) {
   const kp = (kpNum != null) ? KPS.find(k => String(k.num) === String(kpNum)) : activeKpObj();
@@ -3459,13 +3501,14 @@ function applyPlannerPayload(d) {
       if (!l || !PRODS[l.article]) return;
       const it = { id: ++nextId, article: l.article, typeLabel: '', priceType: l.type === 'exterior' ? 'exterior' : 'interior',
         qty: Math.max(1, +l.qty || 1), customPrice: (l.price_usd != null && isFinite(+l.price_usd)) ? Math.round(+l.price_usd * 100) / 100 : null,
+        customRound: true,                                  // цена планировщика — по той же сетке курса дня, что и там
         customDesc: null, plannerKey: l.key };
       if (l.dims) it.dims = l.dims;                         // нестандартный размер → артикул с индексом длины, размеры на листе
       items.push(it);
     });
     if (!items.length) return;
     const data = JSON.parse(JSON.stringify(base));
-    data.pkgUSD = null; data.mountUSD = null; data.edits = {};
+    data.pkgUSD = null; data.mountUSD = null; data.pkgCur = null; data.mountCur = null; data.edits = {};
     freshKpDates(data);
     if (cl.company || cl.name) data.client = cl.company || cl.name;
     if (cl.city) data.city = cl.city;
@@ -3625,12 +3668,49 @@ function catalogModelOrder(arts) {
   ordG.concat(restG).forEach(c => (g.green[c] || []).forEach(a => out.push(a)));
   return out;
 }
-// цена без суффикса валюты (число) и метка валюты для заголовка
-function moneyNum(usd) {
-  const curr = getCurr(); const v = usd * getRate();
-  if (curr === 'KZT' || curr === 'RUB') return Math.round(v).toLocaleString('en-US', { maximumFractionDigits: 0 }).replace(/,/g, ' ');
-  return v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });   // USD/EUR/CHF — 2 знака
+// ===== СУММЫ В ВАЛЮТЕ — как на сайте и в планировщике =====
+// Цена модели в валюте = round(цена в $ × курс дня, шаг валюты): тенге — до 1000 ₸, рубли — до 100 ₽,
+// $/€/CHF — до единицы (шаги приходят из хаба вместе с курсом, /fx → round). Строка = цена × кол-во,
+// итоги — суммы строк: арифметика КП сходится, а цены те же, что на parametrica.kz и в ведомости планировщика.
+// Вписанные вручную суммы (своя цена, своя доставка/монтаж) не округляются — какие вписали, такие и стоят.
+function fxStep(curr, rate) {
+  const c = curr || getCurr();
+  if (FX_ROUND && +FX_ROUND[c] > 0) return +FX_ROUND[c];
+  if (c === 'KZT') return 1000;
+  if (c === 'RUB') return 100;
+  const r = +rate || getRate();
+  return r > 1000 ? 1000 : r > 20 ? 100 : 1;
 }
+function curAmount(usd) { const r = getRate(), st = fxStep(getCurr(), r); return Math.round((+usd || 0) * r / st) * st; }   // каталожная сумма → по шагу
+function curExact(usd) { const v = (+usd || 0) * getRate(), c = getCurr(); return (c === 'KZT' || c === 'RUB') ? Math.round(v) : Math.round(v * 100) / 100; }
+function curRound(v) { const st = fxStep(getCurr(), getRate()); return Math.round((+v || 0) / st) * st; }   // сумма уже в валюте → по шагу
+function fmtCur(v) {                                   // число в валюте → «1 375 000» / «2,157.00»
+  const curr = getCurr();
+  if (curr === 'KZT' || curr === 'RUB') return Math.round(v).toLocaleString('en-US', { maximumFractionDigits: 0 }).replace(/,/g, ' ');
+  return (+v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });   // USD/EUR/CHF — 2 знака
+}
+// вписанная вручную сумма {v, c}: в этой же валюте — ровно то число, иначе null
+function typedCur(o) { return (o && o.c === getCurr() && o.v !== '' && o.v != null && isFinite(+o.v)) ? +o.v : null; }
+// цена позиции за штуку в валюте: своя вписанная — как вписали; из планировщика и каталожная — по шагу валюты
+function itemUnitCur(item, items, f) {
+  f = (f == null) ? 1 : f;
+  if (item.customPrice != null) {
+    if (item.customRound) return curAmount(item.customPrice * f);
+    const t = typedCur(item.customCur);
+    if (t != null) { if (f === 1) return t; const c = getCurr(); return (c === 'KZT' || c === 'RUB') ? Math.round(t * f) : Math.round(t * f * 100) / 100; }
+    return curExact(item.customPrice * f);
+  }
+  return PRODS[item.article] ? curAmount(unitPriceUSD(item, items) * f) : 0;
+}
+// значение поля «своя цена» позиции (пусто — цены нет)
+function customPriceStr(it) {
+  if (!it || it.customPrice == null) return '';
+  if (it.customRound) return priceDisplayStr(it.customPrice);
+  const t = typedCur(it.customCur);
+  return t != null ? String(t) : priceDisplayStr(it.customPrice, true);
+}
+// цена без суффикса валюты (число) и метка валюты для заголовка
+function moneyNum(usd) { return fmtCur(curAmount(usd)); }
 function currLabel() { return getCurr(); }
 function dimsStar(p) { let s = fmtDims(p); if (!s) return ''; const u = L('mm').trim(); if (s.endsWith(u)) s = s.slice(0, -u.length); return s + ' ' + u + '*'; }   // размеры с «мм*» (язык)
 
@@ -3797,10 +3877,13 @@ function makeStaticFooted(src) {
 // возвращает имена файлов (для src и для поиска зума)
 function pickGallery(p, count) {
   count = count || 2;
+  // у копии (images_from) своих подборок нет — берём подборки модели-источника
+  const has = a => (typeof GALLERY_1UP !== 'undefined' && Array.isArray(GALLERY_1UP[a])) || Array.isArray(GALLERY_PICKS[a]);
+  const key = has(p.article) ? p.article : imgSource(p).article;
   // отдельный набор для 1-up (count<=2): строже, чем плотный 2-up
-  if (count <= 2 && typeof GALLERY_1UP !== 'undefined' && Array.isArray(GALLERY_1UP[p.article]))
-    return GALLERY_1UP[p.article].slice(0, count);
-  const picks = GALLERY_PICKS[p.article];
+  if (count <= 2 && typeof GALLERY_1UP !== 'undefined' && Array.isArray(GALLERY_1UP[key]))
+    return GALLERY_1UP[key].slice(0, count);
+  const picks = GALLERY_PICKS[key];
   // кураторский список уже отфильтрован по правилам (рендеры на белом, без видов сверху/сбоку) —
   // НЕ добиваем отсеянными кадрами; лучше показать меньше
   if (Array.isArray(picks)) return picks.slice(0, count);
@@ -3808,7 +3891,8 @@ function pickGallery(p, count) {
 }
 // безопасный зум содержимого изображения (1 = без зума)
 function imgZoom(article, filename) {
-  const z = IMAGE_ZOOM[article] && IMAGE_ZOOM[article][filename];
+  const a = IMAGE_ZOOM[article] ? article : imgKey(article);   // у копии — зум кадров модели-источника
+  const z = IMAGE_ZOOM[a] && IMAGE_ZOOM[a][filename];
   return (z && z > 1.01) ? z : 1;
 }
 function zoomStyle(article, filename) {
@@ -3833,7 +3917,7 @@ function productInner(p, article, side, withHeader, galleryCount, opts) {
   else if (d.height_min_mm) specRows.push([L('height'), d.height_min_mm + L('mm'), 'h']);
   else if (d.height_max_mm) specRows.push([L('height'), d.height_max_mm + L('mm'), 'h']);
 
-  const bannerFn = BANNER_PICKS[article] || (p.images || [])[0] || '';  // основное фото по правилам (рендер, скамья целиком)
+  const bannerFn = BANNER_PICKS[article] || BANNER_PICKS[imgKey(article)] || (p.images || [])[0] || '';  // основное фото по правилам (рендер, скамья целиком); у копии — как у источника
   const banner = bannerFn ? imgSrc(p, bannerFn) : '';
   const gallery = pickGallery(p, galleryCount || 2);   // имена нижних фото
   const gg = gallery.length >= 4 ? 'gg4' : gallery.length === 3 ? 'gg3' : gallery.length === 2 ? 'gg2' : 'gg1';
@@ -3857,7 +3941,7 @@ function productInner(p, article, side, withHeader, galleryCount, opts) {
         <div class="pc-ctl pc-model">
           <select onchange="tbSetBench(${entry.id}, this.value)" title="сменить модель этой позиции">${buildOptsKP(article)}</select>
         </div>
-        <label class="pc-price">Цена (${getCurr()}): <input type="number" step="0.01" value="${entry.customPrice != null ? priceDisplayStr(entry.customPrice) : ''}" placeholder="${priceDisplayStr(priceOfKP(p, entry.priceType))}" onchange="tbSetPrice(${entry.id}, this.value)"></label>
+        <label class="pc-price">Цена (${getCurr()}): <input type="number" step="0.01" value="${customPriceStr(entry)}" placeholder="${priceDisplayStr(priceOfKP(p, entry.priceType))}" onchange="tbSetPrice(${entry.id}, this.value)"></label>
       </div>`
     : `<div class="prod-controls no-print">
         <label class="pc-chk"><input type="checkbox" class="pc-big" ${isSel(article) ? 'checked' : ''} onchange="selToggle('${esc(article)}')"><span class="pc-lab">в подборку</span></label>
@@ -3876,7 +3960,7 @@ function productInner(p, article, side, withHeader, galleryCount, opts) {
         </div>
         ${dimNoteHTML(entry || article, entry ? null : ITEMS)}
         <div class="prod-box">
-          ${usd ? `<div class="prod-price-row"><div class="prod-price">${esc(fmtMoney(usd))}</div></div>` : ''}
+          ${usd ? `<div class="prod-price-row"><div class="prod-price">${esc(fmtCur(entry ? itemUnitCur(entry) : curAmount(usd)) + ' ' + getCurr())}</div></div>` : ''}
           <div class="prod-specs-head">${L('dims')}</div>
           <div class="prod-specs">
             ${specRows.map(([l,v,ax]) => `<div class="spec-row"><span class="spec-lab">${l}:</span><span class="spec-val"${ax ? ` contenteditable="true" onblur="${entry ? `tbSetItemDimAxis(${entry.id},'${ax}', this.innerText)` : `pdSetDim('${esc(article)}','${ax}', this.innerText)`}" title="изменить размер — пересчитается цена и в таблице КП"` : ''}>${v}</span></div>`).join('')}
@@ -4010,6 +4094,19 @@ function makeTable(kp, side) {
   const totalUSD = netUSD + pkgUSD + mountUSD;
   // итоговый режим: скидка «зашита» в цены позиций, отдельная строка «Скидка» не показывается
   const finalFactor = (FINAL_MODE && showDisc && pct > 0) ? (1 - pct / 100) : 1;
+  // ---- суммы в валюте: цена строки — по шагу валюты (как на сайте), строка = цена × кол-во, итоги — суммы строк ----
+  let subtotalCur = 0, linesCur = 0;
+  items.forEach(item => {
+    if (!(PRODS[item.article] || item.customPrice != null)) return;
+    const q = item.qty || 1;
+    subtotalCur += itemUnitCur(item, items, 1) * q;
+    linesCur += itemUnitCur(item, items, finalFactor) * q;
+  });
+  const discCur = (showDisc && !FINAL_MODE && pct > 0) ? curRound(subtotalCur * pct / 100) : 0;
+  const netCur = FINAL_MODE ? linesCur : subtotalCur - discCur;
+  const pkgCur = !pkgOn ? 0 : (d.pkgUSD == null ? curAmount(tariffUSD) : (typedCur(d.pkgCur) != null ? typedCur(d.pkgCur) : curAmount(d.pkgUSD)));
+  const mountCur = !mountOn ? 0 : (d.mountUSD == null ? curAmount(tariffUSD) : (typedCur(d.mountCur) != null ? typedCur(d.mountCur) : curAmount(d.mountUSD)));
+  const totalCur = netCur + pkgCur + mountCur;
 
   // ---- 2-й проход: строки таблицы ----
   let rows = '';
@@ -4018,7 +4115,7 @@ function makeTable(kp, side) {
     const hasPrice = p || item.customPrice != null;
     const unitUSD = unitPriceUSD(item, items);
     const qty = item.qty || 1;
-    const unitShown = unitUSD * finalFactor;
+    const unitShown = hasPrice ? itemUnitCur(item, items, finalFactor) : 0;   // в валюте КП
     const lineShown = unitShown * qty;
 
     // материал: свой у позиции (item.customMat) либо общий из панели слева
@@ -4066,8 +4163,8 @@ function makeTable(kp, side) {
       </div>`;
     }
 
-    const priceText = hasPrice ? moneyNum(unitShown) : '';
-    const overlayVal = item.customPrice != null ? priceDisplayStr(item.customPrice) : '';
+    const priceText = hasPrice ? fmtCur(unitShown) : '';
+    const overlayVal = customPriceStr(item);
     const overlayPh = p ? priceDisplayStr(priceOfKP(p, item.priceType)) : '';
 
     rows += `<tr class="data${isEmpty ? ' empty-row' : ''}">
@@ -4079,13 +4176,13 @@ function makeTable(kp, side) {
           <input type="number" class="price-overlay" step="0.01" value="${overlayVal}" placeholder="${overlayPh}" onchange="tbSetPrice(${item.id}, this.value)">
         </div>
       </td>
-      <td class="r last-col">${priceText ? moneyNum(lineShown) : ''}<span class="row-dup no-print" onclick="tbDuplicate(${item.id})" title="дублировать строку — для другой покраски или размера">⧉</span><span class="row-del no-print" onclick="tbRemove(${item.id})" title="удалить">×</span></td>
+      <td class="r last-col">${priceText ? fmtCur(lineShown) : ''}<span class="row-dup no-print" onclick="tbDuplicate(${item.id})" title="дублировать строку — для другой покраски или размера">⧉</span><span class="row-del no-print" onclick="tbRemove(${item.id})" title="удалить">×</span></td>
     </tr>`;
   });
 
   const subtotalRow = `<tr class="tr-subtotal">
     <td colspan="3"${edAttr(kpNum, 'rowProducts')}>${edText(kpNum, 'rowProducts', L('rowProducts'))}</td>
-    <td class="r">${moneyNum(FINAL_MODE ? netUSD : subtotalUSD)}</td>
+    <td class="r">${fmtCur(FINAL_MODE ? linesCur : subtotalCur)}</td>
   </tr>`;
 
   let discountRows = '';
@@ -4093,12 +4190,12 @@ function makeTable(kp, side) {
     discountRows += `<tr class="tr-discount">
       <td colspan="2"${edAttr(kpNum, 'rowDiscount')}>${edText(kpNum, 'rowDiscount', L('rowDiscount'))}</td>
       <td class="r"><input type="number" class="pct" step="0.5" min="0" max="100" value="${pct}" onchange="tbSetDiscPct(this.value, ${kpNum})"> %</td>
-      <td class="r">${discUSD > 0 ? '−' + moneyNum(discUSD) : moneyNum(0)}</td>
+      <td class="r">${discCur > 0 ? '−' + fmtCur(discCur) : fmtCur(0)}</td>
     </tr>`;
-    if (discUSD > 0) {
+    if (discCur > 0) {
       discountRows += `<tr class="tr-net">
         <td colspan="3"${edAttr(kpNum, 'rowNet')}>${edText(kpNum, 'rowNet', L('rowNet'))}</td>
-        <td class="r">${moneyNum(netUSD)}</td>
+        <td class="r">${fmtCur(netCur)}</td>
       </tr>`;
     }
   }
@@ -4107,16 +4204,16 @@ function makeTable(kp, side) {
   const kmRow = '';
   const pkgRow = pkgOn ? `<tr class="tr-delivery">
     <td colspan="3"${edAttr(kpNum, 'rowPkg')}>${edText(kpNum, 'rowPkg', L('rowPkg'))}</td>
-    <td class="r" contenteditable="true" onblur="tbSetKpPkg('${esc(String(kpNum))}', this.innerText)" title="изменить сумму вручную">${moneyNum(pkgUSD)}</td>
+    <td class="r" contenteditable="true" onblur="tbSetKpPkg('${esc(String(kpNum))}', this.innerText)" title="изменить сумму вручную">${fmtCur(pkgCur)}</td>
   </tr>` : '';
   const mountRow = mountOn ? `<tr class="tr-mount">
     <td colspan="3"${edAttr(kpNum, 'rowMount')}>${edText(kpNum, 'rowMount', L('rowMount'))}</td>
-    <td class="r" contenteditable="true" onblur="tbSetKpMount('${esc(String(kpNum))}', this.innerText)" title="изменить сумму вручную">${moneyNum(mountUSD)}</td>
+    <td class="r" contenteditable="true" onblur="tbSetKpMount('${esc(String(kpNum))}', this.innerText)" title="изменить сумму вручную">${fmtCur(mountCur)}</td>
   </tr>` : '';
 
   const totalRow = `<tr class="tr-total">
     <td colspan="3"${edAttr(kpNum, 'rowTotal')}>${edText(kpNum, 'rowTotal', L('rowTotal'))}</td>
-    <td class="r">${moneyNum(totalUSD)}</td>
+    <td class="r">${fmtCur(totalCur)}</td>
   </tr>`;
 
   const client = (d.client || '').trim() || '___________';
@@ -4997,6 +5094,8 @@ function impApply() {
       priceType: s.priceType || 'interior',      // покраска переносится
       qty: s.qty || 1,
       customPrice: (s.customPrice != null) ? s.customPrice : null,
+      customCur: s.customCur ? { v: s.customCur.v, c: s.customCur.c } : null,   // вписанная цена — в своей валюте
+      customRound: !!s.customRound,
       customDesc: null,
       customName: s.customName || '',
       customDims: s.customDims || '',
