@@ -4838,6 +4838,21 @@ const STORE_URL = 'api.php';            // относительный путь: 
 let CUSTOM_MODELS = {};                 // article -> запись своей модели
 let SAVED_KP_ID = null;                 // id текущего КП на сайте (если открыт с сайта)
 
+// Копии моделей (images_from): сборка build_offline.py после основного скрипта подменяет imgSrc и scThumbSrc
+// на поиск фото в памяти строго по «артикулу|файлу», и у копии фото не находилось. Этот блок идёт после
+// подмены — оборачиваем то, что есть: у копии фото и главный кадр берутся у модели-источника.
+(function () {
+  const baseImg = imgSrc, baseThumb = scThumbSrc;
+  imgSrc = function (p, fn) { const s = p ? imgSource(p) : p; return (s && s !== p) ? baseImg(s, fn) : baseImg(p, fn); };
+  scThumbSrc = function (art) {
+    const p = PRODS[art]; if (!p) return '';
+    const s = imgSource(p);
+    if (!s || s === p) return baseThumb(art);
+    const fn = BANNER_PICKS[art] || BANNER_PICKS[s.article] || (p.images || [])[0] || '';
+    return fn ? imgSrc(p, fn) : '';
+  };
+})();
+
 const Store = {
   async req(params, body) {
     const qs = Object.keys(params).map(k => k + '=' + encodeURIComponent(params[k])).join('&');
