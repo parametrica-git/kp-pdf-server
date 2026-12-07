@@ -24,8 +24,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 6045,
-    "price_exterior_usd": 7314,
+    "price_interior_usd": 6169,
+    "price_exterior_usd": 7465,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -39,14 +39,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 6045,
-    "price_exterior_final_usd": 7314,
-    "price_exterior_list_usd": 6649,
+    "price_interior_final_usd": 6169,
+    "price_exterior_final_usd": 7465,
+    "price_exterior_list_usd": 6786,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 6045,
+    "price_interior_list_usd": 6169,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.398Z",
+    "price_updated_at": "2026-12-07T07:35:23.398Z"
   },
   "P4.6": {
     "article": "P4.6",
@@ -73,8 +73,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 5565,
-    "price_exterior_usd": 6734,
+    "price_interior_usd": 5697,
+    "price_exterior_usd": 6893,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -96,13 +96,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 5565,
-    "price_exterior_final_usd": 6734,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z",
-    "price_exterior_list_usd": 6122,
+    "price_interior_final_usd": 5697,
+    "price_exterior_final_usd": 6893,
+    "updated_at": "2026-12-07T07:35:23.398Z",
+    "price_updated_at": "2026-12-07T07:35:23.398Z",
+    "price_exterior_list_usd": 6266,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 5565,
+    "price_interior_list_usd": 5697,
     "price_int_pct": 100
   },
   "W2.12": {
@@ -130,8 +130,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 18335,
-    "price_exterior_usd": 22185,
+    "price_interior_usd": 18523,
+    "price_exterior_usd": 22413,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -156,14 +156,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 18335,
-    "price_exterior_final_usd": 22185,
-    "price_exterior_list_usd": 20168,
+    "price_interior_final_usd": 18523,
+    "price_exterior_final_usd": 22413,
+    "price_exterior_list_usd": 20375,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 18335,
+    "price_interior_list_usd": 18523,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "FL1.235": {
     "article": "FL1.235",
@@ -190,8 +190,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2447,
-    "price_exterior_usd": 2961,
+    "price_interior_usd": 2506,
+    "price_exterior_usd": 3033,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -207,14 +207,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2447,
-    "price_exterior_final_usd": 2961,
-    "price_exterior_list_usd": 2692,
+    "price_interior_final_usd": 2506,
+    "price_exterior_final_usd": 3033,
+    "price_exterior_list_usd": 2757,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 2447,
+    "price_interior_list_usd": 2506,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "P4.3": {
     "article": "P4.3",
@@ -241,8 +241,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3439,
-    "price_exterior_usd": 4160,
+    "price_interior_usd": 3530,
+    "price_exterior_usd": 4271,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -267,14 +267,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3439,
-    "price_exterior_final_usd": 4160,
-    "price_exterior_list_usd": 3782,
+    "price_interior_final_usd": 3530,
+    "price_exterior_final_usd": 4271,
+    "price_exterior_list_usd": 3883,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 3439,
+    "price_interior_list_usd": 3530,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Wi-F": {
     "article": "Wi-F",
@@ -301,8 +301,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 21637,
-    "price_exterior_usd": 26180,
+    "price_interior_usd": 22160,
+    "price_exterior_usd": 26814,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -326,14 +326,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 21637,
-    "price_exterior_final_usd": 26180,
-    "price_interior_list_usd": 21637,
+    "price_interior_final_usd": 22160,
+    "price_exterior_final_usd": 26814,
+    "price_interior_list_usd": 22160,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 23800,
+    "price_exterior_list_usd": 24376,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Wi-8": {
     "article": "Wi-8",
@@ -360,8 +360,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 24463,
-    "price_exterior_usd": 29601,
+    "price_interior_usd": 25051,
+    "price_exterior_usd": 30313,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -384,14 +384,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 24463,
-    "price_exterior_final_usd": 29601,
-    "price_interior_list_usd": 24463,
+    "price_interior_final_usd": 25051,
+    "price_exterior_final_usd": 30313,
+    "price_interior_list_usd": 25051,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 26910,
+    "price_exterior_list_usd": 27557,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Gi-5.25": {
     "article": "Gi-5.25",
@@ -418,8 +418,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 6266,
-    "price_exterior_usd": 7582,
+    "price_interior_usd": 6387,
+    "price_exterior_usd": 7729,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -444,14 +444,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 6266,
-    "price_exterior_final_usd": 7582,
-    "price_interior_list_usd": 6266,
+    "price_interior_final_usd": 6387,
+    "price_exterior_final_usd": 7729,
+    "price_interior_list_usd": 6387,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 6893,
+    "price_exterior_list_usd": 7026,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Gi-5.2": {
     "article": "Gi-5.2",
@@ -478,8 +478,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4950,
-    "price_exterior_usd": 5990,
+    "price_interior_usd": 5043,
+    "price_exterior_usd": 6102,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -504,14 +504,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4950,
-    "price_exterior_final_usd": 5990,
-    "price_interior_list_usd": 4950,
+    "price_interior_final_usd": 5043,
+    "price_exterior_final_usd": 6102,
+    "price_interior_list_usd": 5043,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 5445,
+    "price_exterior_list_usd": 5547,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Gi-5.1": {
     "article": "Gi-5.1",
@@ -538,8 +538,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 10500,
-    "price_exterior_usd": 12705,
+    "price_interior_usd": 10562,
+    "price_exterior_usd": 12780,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -563,14 +563,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 10500,
-    "price_exterior_final_usd": 12705,
-    "price_interior_list_usd": 10500,
+    "price_interior_final_usd": 10562,
+    "price_exterior_final_usd": 12780,
+    "price_interior_list_usd": 10562,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 11550,
+    "price_exterior_list_usd": 11618,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "B2.3": {
     "article": "B2.3",
@@ -597,8 +597,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3088,
-    "price_exterior_usd": 3737,
+    "price_interior_usd": 3173,
+    "price_exterior_usd": 3840,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -623,14 +623,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3088,
-    "price_exterior_final_usd": 3737,
-    "price_exterior_list_usd": 3397,
+    "price_interior_final_usd": 3173,
+    "price_exterior_final_usd": 3840,
+    "price_exterior_list_usd": 3491,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 3088,
+    "price_interior_list_usd": 3173,
     "price_int_pct": 100,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "F1.5": {
     "article": "F1.5",
@@ -657,8 +657,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 6825,
-    "price_exterior_usd": 8259,
+    "price_interior_usd": 6974,
+    "price_exterior_usd": 8438,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -683,14 +683,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 6825,
-    "price_exterior_final_usd": 8259,
-    "price_exterior_list_usd": 7508,
+    "price_interior_final_usd": 6974,
+    "price_exterior_final_usd": 8438,
+    "price_exterior_list_usd": 7671,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 6825,
+    "price_interior_list_usd": 6974,
     "price_int_pct": 100,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "FL1.266": {
     "article": "FL1.266",
@@ -717,8 +717,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4725,
-    "price_exterior_usd": 5717,
+    "price_interior_usd": 4821,
+    "price_exterior_usd": 5833,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -740,14 +740,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4725,
-    "price_exterior_final_usd": 5717,
-    "price_exterior_list_usd": 5197,
+    "price_interior_final_usd": 4821,
+    "price_exterior_final_usd": 5833,
+    "price_exterior_list_usd": 5303,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 4725,
+    "price_interior_list_usd": 4821,
     "price_int_pct": 100,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "L3.1": {
     "article": "L3.1",
@@ -774,8 +774,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1958,
-    "price_exterior_usd": 2369,
+    "price_interior_usd": 2012,
+    "price_exterior_usd": 2434,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -800,14 +800,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1958,
-    "price_exterior_final_usd": 2369,
-    "price_exterior_list_usd": 2154,
+    "price_interior_final_usd": 2012,
+    "price_exterior_final_usd": 2434,
+    "price_exterior_list_usd": 2213,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 1958,
+    "price_interior_list_usd": 2012,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "P4.52": {
     "article": "P4.52",
@@ -834,8 +834,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2922,
-    "price_exterior_usd": 3535,
+    "price_interior_usd": 2986,
+    "price_exterior_usd": 3612,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -853,14 +853,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2922,
-    "price_exterior_final_usd": 3535,
-    "price_exterior_list_usd": 3214,
+    "price_interior_final_usd": 2986,
+    "price_exterior_final_usd": 3612,
+    "price_exterior_list_usd": 3284,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 2922,
+    "price_interior_list_usd": 2986,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "P4.51": {
     "article": "P4.51",
@@ -887,8 +887,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4182,
-    "price_exterior_usd": 5060,
+    "price_interior_usd": 4263,
+    "price_exterior_usd": 5158,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -905,14 +905,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4182,
-    "price_exterior_final_usd": 5060,
-    "price_exterior_list_usd": 4600,
+    "price_interior_final_usd": 4263,
+    "price_exterior_final_usd": 5158,
+    "price_exterior_list_usd": 4689,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 4182,
+    "price_interior_list_usd": 4263,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "P4.5": {
     "article": "P4.5",
@@ -939,8 +939,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4658,
-    "price_exterior_usd": 5636,
+    "price_interior_usd": 4743,
+    "price_exterior_usd": 5740,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -958,14 +958,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4658,
-    "price_exterior_final_usd": 5636,
-    "price_exterior_list_usd": 5124,
+    "price_interior_final_usd": 4743,
+    "price_exterior_final_usd": 5740,
+    "price_exterior_list_usd": 5218,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 4658,
+    "price_interior_list_usd": 4743,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Gi-6.3": {
     "article": "Gi-6.3",
@@ -992,8 +992,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4797,
-    "price_exterior_usd": 5805,
+    "price_interior_usd": 4814,
+    "price_exterior_usd": 5825,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -1018,14 +1018,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4797,
-    "price_exterior_final_usd": 5805,
-    "price_interior_list_usd": 4797,
+    "price_interior_final_usd": 4814,
+    "price_exterior_final_usd": 5825,
+    "price_interior_list_usd": 4814,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 5277,
+    "price_exterior_list_usd": 5295,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "Gi-6.22": {
     "article": "Gi-6.22",
@@ -1052,8 +1052,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3370,
-    "price_exterior_usd": 4078,
+    "price_interior_usd": 3385,
+    "price_exterior_usd": 4095,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -1078,14 +1078,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3370,
-    "price_exterior_final_usd": 4078,
-    "price_interior_list_usd": 3370,
+    "price_interior_final_usd": 3385,
+    "price_exterior_final_usd": 4095,
+    "price_interior_list_usd": 3385,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 3707,
+    "price_exterior_list_usd": 3723,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S4.124": {
     "article": "S4.124",
@@ -1112,8 +1112,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3657,
-    "price_exterior_usd": 4425,
+    "price_interior_usd": 3733,
+    "price_exterior_usd": 4518,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -1138,13 +1138,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3657,
-    "price_exterior_final_usd": 4425,
-    "updated_at": "2026-11-16T08:42:42.803Z",
-    "price_updated_at": "2026-11-16T08:42:42.803Z",
-    "price_interior_list_usd": 3657,
+    "price_interior_final_usd": 3733,
+    "price_exterior_final_usd": 4518,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 3733,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 4023,
+    "price_exterior_list_usd": 4107,
     "price_ext_pct": 110
   },
   "S4.1210": {
@@ -1172,8 +1172,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 7220,
-    "price_exterior_usd": 8736,
+    "price_interior_usd": 7362,
+    "price_exterior_usd": 8908,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -1198,14 +1198,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 7220,
-    "price_exterior_final_usd": 8736,
-    "price_interior_list_usd": 7220,
+    "price_interior_final_usd": 7362,
+    "price_exterior_final_usd": 8908,
+    "price_interior_list_usd": 7362,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 7942,
+    "price_exterior_list_usd": 8098,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S3.71": {
     "article": "S3.71",
@@ -1232,8 +1232,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4222,
-    "price_exterior_usd": 5108,
+    "price_interior_usd": 4278,
+    "price_exterior_usd": 5177,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1258,13 +1258,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4222,
-    "price_exterior_final_usd": 5108,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 4222,
+    "price_interior_final_usd": 4278,
+    "price_exterior_final_usd": 5177,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 4278,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 4644,
+    "price_exterior_list_usd": 4706,
     "price_ext_pct": 110
   },
   "GLT4.1": {
@@ -1292,8 +1292,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4427,
-    "price_exterior_usd": 5356,
+    "price_interior_usd": 4479,
+    "price_exterior_usd": 5420,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -1318,14 +1318,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4427,
-    "price_exterior_final_usd": 5356,
-    "price_exterior_list_usd": 4869,
+    "price_interior_final_usd": 4479,
+    "price_exterior_final_usd": 5420,
+    "price_exterior_list_usd": 4927,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 4427,
+    "price_interior_list_usd": 4479,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "LT1.8": {
     "article": "LT1.8",
@@ -1352,8 +1352,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 870,
-    "price_exterior_usd": 1053,
+    "price_interior_usd": 877,
+    "price_exterior_usd": 1062,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -1370,13 +1370,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 870,
-    "price_exterior_final_usd": 1053,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 870,
+    "price_interior_final_usd": 877,
+    "price_exterior_final_usd": 1062,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 877,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 957,
+    "price_exterior_list_usd": 965,
     "price_ext_pct": 110
   },
   "LT1.8.1": {
@@ -1404,8 +1404,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 769,
-    "price_exterior_usd": 931,
+    "price_interior_usd": 775,
+    "price_exterior_usd": 938,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -1425,13 +1425,13 @@
     "discount_int_qty": 4,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "updated_at": "2026-11-17T09:36:37.497Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_final_usd": 577,
-    "price_exterior_final_usd": 931,
-    "price_interior_list_usd": 769,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_final_usd": 581,
+    "price_exterior_final_usd": 938,
+    "price_interior_list_usd": 775,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 846,
+    "price_exterior_list_usd": 853,
     "price_ext_pct": 110
   },
   "S4.18": {
@@ -1459,8 +1459,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1526,
-    "price_exterior_usd": 1847,
+    "price_interior_usd": 1563,
+    "price_exterior_usd": 1891,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -1477,13 +1477,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1526,
-    "price_exterior_final_usd": 1847,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 1526,
+    "price_interior_final_usd": 1563,
+    "price_exterior_final_usd": 1891,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 1563,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1679,
+    "price_exterior_list_usd": 1719,
     "price_ext_pct": 110
   },
   "S4.12": {
@@ -1511,8 +1511,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 10610,
-    "price_exterior_usd": 12838,
+    "price_interior_usd": 10845,
+    "price_exterior_usd": 13122,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1537,14 +1537,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 10610,
-    "price_exterior_final_usd": 12838,
-    "price_exterior_list_usd": 11671,
+    "price_interior_final_usd": 10845,
+    "price_exterior_final_usd": 13122,
+    "price_exterior_list_usd": 11929,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 10610,
+    "price_interior_list_usd": 10845,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S3.411": {
     "article": "S3.411",
@@ -1571,8 +1571,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1253,
-    "price_exterior_usd": 1516,
+    "price_interior_usd": 1282,
+    "price_exterior_usd": 1551,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1588,14 +1588,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1253,
-    "price_exterior_final_usd": 1516,
-    "price_interior_list_usd": 1253,
+    "price_interior_final_usd": 1282,
+    "price_exterior_final_usd": 1551,
+    "price_interior_list_usd": 1282,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1378,
+    "price_exterior_list_usd": 1410,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S3.421": {
     "article": "S3.421",
@@ -1622,8 +1622,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2366,
-    "price_exterior_usd": 2863,
+    "price_interior_usd": 2418,
+    "price_exterior_usd": 2926,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1640,14 +1640,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2366,
-    "price_exterior_final_usd": 2863,
-    "price_interior_list_usd": 2366,
+    "price_interior_final_usd": 2418,
+    "price_exterior_final_usd": 2926,
+    "price_interior_list_usd": 2418,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 2603,
+    "price_exterior_list_usd": 2660,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S3.431": {
     "article": "S3.431",
@@ -1674,8 +1674,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2366,
-    "price_exterior_usd": 2863,
+    "price_interior_usd": 2418,
+    "price_exterior_usd": 2926,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1692,14 +1692,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2366,
-    "price_exterior_final_usd": 2863,
-    "price_interior_list_usd": 2366,
+    "price_interior_final_usd": 2418,
+    "price_exterior_final_usd": 2926,
+    "price_interior_list_usd": 2418,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 2603,
+    "price_exterior_list_usd": 2660,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "GL1.32": {
     "article": "GL1.32",
@@ -1726,8 +1726,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 7215,
-    "price_exterior_usd": 8730,
+    "price_interior_usd": 7297,
+    "price_exterior_usd": 8829,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1752,14 +1752,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 7215,
-    "price_exterior_final_usd": 8730,
-    "price_interior_list_usd": 7215,
+    "price_interior_final_usd": 7297,
+    "price_exterior_final_usd": 8829,
+    "price_interior_list_usd": 7297,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 7936,
+    "price_exterior_list_usd": 8026,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "FL1.1": {
     "article": "FL1.1",
@@ -1786,8 +1786,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3386,
-    "price_exterior_usd": 4096,
+    "price_interior_usd": 3418,
+    "price_exterior_usd": 4136,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1812,13 +1812,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3386,
-    "price_exterior_final_usd": 4096,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 3386,
+    "price_interior_final_usd": 3418,
+    "price_exterior_final_usd": 4136,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 3418,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 3724,
+    "price_exterior_list_usd": 3760,
     "price_ext_pct": 110
   },
   "T2.31": {
@@ -1846,8 +1846,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 826,
-    "price_exterior_usd": 999,
+    "price_interior_usd": 831,
+    "price_exterior_usd": 1005,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -1872,13 +1872,13 @@
     "discount_int_qty": 4,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 620,
-    "price_exterior_final_usd": 999,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 826,
+    "price_interior_final_usd": 623,
+    "price_exterior_final_usd": 1005,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 831,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 908,
+    "price_exterior_list_usd": 914,
     "price_ext_pct": 110
   },
   "ST1.31": {
@@ -1906,8 +1906,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1036,
-    "price_exterior_usd": 1253,
+    "price_interior_usd": 1049,
+    "price_exterior_usd": 1268,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -1923,13 +1923,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1036,
-    "price_exterior_final_usd": 1253,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 1036,
+    "price_interior_final_usd": 1049,
+    "price_exterior_final_usd": 1268,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 1049,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1139,
+    "price_exterior_list_usd": 1153,
     "price_ext_pct": 110
   },
   "S3.33": {
@@ -1957,8 +1957,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1728,
-    "price_exterior_usd": 2091,
+    "price_interior_usd": 1762,
+    "price_exterior_usd": 2132,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -1980,13 +1980,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1728,
-    "price_exterior_final_usd": 2091,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 1728,
+    "price_interior_final_usd": 1762,
+    "price_exterior_final_usd": 2132,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 1762,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1901,
+    "price_exterior_list_usd": 1938,
     "price_ext_pct": 110
   },
   "S3.22": {
@@ -2014,8 +2014,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1898,
-    "price_exterior_usd": 2297,
+    "price_interior_usd": 1942,
+    "price_exterior_usd": 2350,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2031,13 +2031,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1898,
-    "price_exterior_final_usd": 2297,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 1898,
+    "price_interior_final_usd": 1942,
+    "price_exterior_final_usd": 2350,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 1942,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 2088,
+    "price_exterior_list_usd": 2136,
     "price_ext_pct": 110
   },
   "ST1.21": {
@@ -2065,8 +2065,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 613,
-    "price_exterior_usd": 743,
+    "price_interior_usd": 622,
+    "price_exterior_usd": 752,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2082,13 +2082,13 @@
     "discount_ext_qty": 0,
     "discount_int_pct": 25,
     "discount_int_qty": 1,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_final_usd": 460,
-    "price_exterior_final_usd": 743,
-    "price_interior_list_usd": 613,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_final_usd": 467,
+    "price_exterior_final_usd": 752,
+    "price_interior_list_usd": 622,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 675,
+    "price_exterior_list_usd": 684,
     "price_ext_pct": 110
   },
   "S3.32": {
@@ -2116,8 +2116,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1728,
-    "price_exterior_usd": 2091,
+    "price_interior_usd": 1762,
+    "price_exterior_usd": 2132,
     "visible": true,
     "ribbon": "COMFORT",
     "images": [
@@ -2134,13 +2134,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1728,
-    "price_exterior_final_usd": 2091,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 1728,
+    "price_interior_final_usd": 1762,
+    "price_exterior_final_usd": 2132,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 1762,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1901,
+    "price_exterior_list_usd": 1938,
     "price_ext_pct": 110
   },
   "ST1.1": {
@@ -2168,8 +2168,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 270,
-    "price_exterior_usd": 327,
+    "price_interior_usd": 274,
+    "price_exterior_usd": 332,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2185,13 +2185,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 270,
-    "price_exterior_final_usd": 327,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 270,
+    "price_interior_final_usd": 274,
+    "price_exterior_final_usd": 332,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 274,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 297,
+    "price_exterior_list_usd": 302,
     "price_ext_pct": 110
   },
   "S3.31": {
@@ -2219,8 +2219,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 960,
-    "price_exterior_usd": 1162,
+    "price_interior_usd": 981,
+    "price_exterior_usd": 1188,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -2236,13 +2236,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 960,
-    "price_exterior_final_usd": 1162,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 960,
+    "price_interior_final_usd": 981,
+    "price_exterior_final_usd": 1188,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 981,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1056,
+    "price_exterior_list_usd": 1080,
     "price_ext_pct": 110
   },
   "S3.21": {
@@ -2270,8 +2270,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 960,
-    "price_exterior_usd": 1162,
+    "price_interior_usd": 981,
+    "price_exterior_usd": 1188,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -2287,13 +2287,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 960,
-    "price_exterior_final_usd": 1162,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 960,
+    "price_interior_final_usd": 981,
+    "price_exterior_final_usd": 1188,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 981,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1056,
+    "price_exterior_list_usd": 1080,
     "price_ext_pct": 110
   },
   "GI-3.12": {
@@ -2321,8 +2321,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4081,
-    "price_exterior_usd": 4938,
+    "price_interior_usd": 4199,
+    "price_exterior_usd": 5081,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -2336,14 +2336,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4081,
-    "price_exterior_final_usd": 4938,
-    "price_exterior_list_usd": 4489,
+    "price_interior_final_usd": 4199,
+    "price_exterior_final_usd": 5081,
+    "price_exterior_list_usd": 4619,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 4081,
+    "price_interior_list_usd": 4199,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "V1.36": {
     "article": "V1.36",
@@ -2370,8 +2370,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2921,
-    "price_exterior_usd": 3534,
+    "price_interior_usd": 2960,
+    "price_exterior_usd": 3582,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -2392,14 +2392,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2921,
-    "price_exterior_final_usd": 3534,
-    "price_exterior_list_usd": 3213,
+    "price_interior_final_usd": 2960,
+    "price_exterior_final_usd": 3582,
+    "price_exterior_list_usd": 3256,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 2921,
+    "price_interior_list_usd": 2960,
     "price_int_pct": 100,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "W5.12-2": {
     "article": "W5.12-2",
@@ -2426,8 +2426,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 12347,
-    "price_exterior_usd": 14939,
+    "price_interior_usd": 12531,
+    "price_exterior_usd": 15162,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2452,14 +2452,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 12347,
-    "price_exterior_final_usd": 14939,
-    "price_exterior_list_usd": 13581,
+    "price_interior_final_usd": 12531,
+    "price_exterior_final_usd": 15162,
+    "price_exterior_list_usd": 13784,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 12347,
+    "price_interior_list_usd": 12531,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "W5.12-1": {
     "article": "W5.12-1",
@@ -2486,8 +2486,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 12347,
-    "price_exterior_usd": 14939,
+    "price_interior_usd": 12531,
+    "price_exterior_usd": 15162,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2510,14 +2510,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 12347,
-    "price_exterior_final_usd": 14939,
-    "price_exterior_list_usd": 13581,
+    "price_interior_final_usd": 12531,
+    "price_exterior_final_usd": 15162,
+    "price_exterior_list_usd": 13784,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 12347,
+    "price_interior_list_usd": 12531,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "L1.8": {
     "article": "L1.8",
@@ -2544,8 +2544,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1056,
-    "price_exterior_usd": 1278,
+    "price_interior_usd": 1076,
+    "price_exterior_usd": 1302,
     "visible": true,
     "ribbon": "MOST POPULAR",
     "images": [
@@ -2569,13 +2569,13 @@
     "discount_ext_qty": 0,
     "discount_int_pct": 25,
     "discount_int_qty": 2,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_final_usd": 792,
-    "price_exterior_final_usd": 1278,
-    "price_interior_list_usd": 1056,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_final_usd": 807,
+    "price_exterior_final_usd": 1302,
+    "price_interior_list_usd": 1076,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 1162,
+    "price_exterior_list_usd": 1184,
     "price_ext_pct": 110
   },
   "GL4.13": {
@@ -2603,8 +2603,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 7680,
-    "price_exterior_usd": 9293,
+    "price_interior_usd": 7815,
+    "price_exterior_usd": 9456,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -2619,14 +2619,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 7680,
-    "price_exterior_final_usd": 9293,
-    "price_exterior_list_usd": 8448,
+    "price_interior_final_usd": 7815,
+    "price_exterior_final_usd": 9456,
+    "price_exterior_list_usd": 8596,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 7680,
+    "price_interior_list_usd": 7815,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "GL4.12": {
     "article": "GL4.12",
@@ -2653,8 +2653,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 5120,
-    "price_exterior_usd": 6195,
+    "price_interior_usd": 5210,
+    "price_exterior_usd": 6304,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2668,14 +2668,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 5120,
-    "price_exterior_final_usd": 6195,
-    "price_exterior_list_usd": 5632,
+    "price_interior_final_usd": 5210,
+    "price_exterior_final_usd": 6304,
+    "price_exterior_list_usd": 5731,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 5120,
+    "price_interior_list_usd": 5210,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "GL4.11": {
     "article": "GL4.11",
@@ -2702,8 +2702,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 5120,
-    "price_exterior_usd": 6195,
+    "price_interior_usd": 5210,
+    "price_exterior_usd": 6304,
     "visible": true,
     "ribbon": "New",
     "images": [
@@ -2717,14 +2717,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 5120,
-    "price_exterior_final_usd": 6195,
-    "price_exterior_list_usd": 5632,
+    "price_interior_final_usd": 5210,
+    "price_exterior_final_usd": 6304,
+    "price_exterior_list_usd": 5731,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 5120,
+    "price_interior_list_usd": 5210,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "L4.1": {
     "article": "L4.1",
@@ -2751,8 +2751,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2560,
-    "price_exterior_usd": 3098,
+    "price_interior_usd": 2605,
+    "price_exterior_usd": 3153,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2768,13 +2768,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2560,
-    "price_exterior_final_usd": 3098,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 2560,
+    "price_interior_final_usd": 2605,
+    "price_exterior_final_usd": 3153,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 2605,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 2816,
+    "price_exterior_list_usd": 2866,
     "price_ext_pct": 110
   },
   "GL2.12": {
@@ -2802,8 +2802,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4182,
-    "price_exterior_usd": 5060,
+    "price_interior_usd": 4238,
+    "price_exterior_usd": 5128,
     "visible": true,
     "ribbon": "BEST PRICE",
     "images": [
@@ -2817,14 +2817,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4182,
-    "price_exterior_final_usd": 5060,
-    "price_exterior_list_usd": 4600,
+    "price_interior_final_usd": 4238,
+    "price_exterior_final_usd": 5128,
+    "price_exterior_list_usd": 4662,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 4182,
+    "price_interior_list_usd": 4238,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "GL2.11": {
     "article": "GL2.11",
@@ -2851,8 +2851,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 4182,
-    "price_exterior_usd": 5060,
+    "price_interior_usd": 4238,
+    "price_exterior_usd": 5128,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2877,13 +2877,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 4182,
-    "price_exterior_final_usd": 5060,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 4182,
+    "price_interior_final_usd": 4238,
+    "price_exterior_final_usd": 5128,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 4238,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 4600,
+    "price_exterior_list_usd": 4662,
     "price_ext_pct": 110
   },
   "L2.1": {
@@ -2911,8 +2911,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2091,
-    "price_exterior_usd": 2530,
+    "price_interior_usd": 2119,
+    "price_exterior_usd": 2564,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2928,14 +2928,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2091,
-    "price_exterior_final_usd": 2530,
-    "price_interior_list_usd": 2091,
+    "price_interior_final_usd": 2119,
+    "price_exterior_final_usd": 2564,
+    "price_interior_list_usd": 2119,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 2300,
+    "price_exterior_list_usd": 2331,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "F4.1": {
     "article": "F4.1",
@@ -2962,8 +2962,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 5021,
-    "price_exterior_usd": 6075,
+    "price_interior_usd": 5112,
+    "price_exterior_usd": 6185,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -2988,14 +2988,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 5021,
-    "price_exterior_final_usd": 6075,
-    "price_interior_list_usd": 5021,
+    "price_interior_final_usd": 5112,
+    "price_exterior_final_usd": 6185,
+    "price_interior_list_usd": 5112,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 5523,
+    "price_exterior_list_usd": 5623,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "F5.1": {
     "article": "F5.1",
@@ -3022,8 +3022,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 12390,
-    "price_exterior_usd": 14991,
+    "price_interior_usd": 12693,
+    "price_exterior_usd": 15358,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3043,14 +3043,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 12390,
-    "price_exterior_final_usd": 14991,
-    "price_exterior_list_usd": 13628,
+    "price_interior_final_usd": 12693,
+    "price_exterior_final_usd": 15358,
+    "price_exterior_list_usd": 13962,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 12390,
+    "price_interior_list_usd": 12693,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "N-1.85": {
     "article": "N-1.85",
@@ -3126,8 +3126,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 8740,
-    "price_exterior_usd": 10575,
+    "price_interior_usd": 8822,
+    "price_exterior_usd": 10676,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3149,13 +3149,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 8740,
-    "price_exterior_final_usd": 10575,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 8740,
+    "price_interior_final_usd": 8822,
+    "price_exterior_final_usd": 10676,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 8822,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 9614,
+    "price_exterior_list_usd": 9705,
     "price_ext_pct": 110
   },
   "P4.2": {
@@ -3183,8 +3183,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3439,
-    "price_exterior_usd": 4160,
+    "price_interior_usd": 3530,
+    "price_exterior_usd": 4271,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3209,14 +3209,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3439,
-    "price_exterior_final_usd": 4160,
-    "price_exterior_list_usd": 3782,
+    "price_interior_final_usd": 3530,
+    "price_exterior_final_usd": 4271,
+    "price_exterior_list_usd": 3883,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 3439,
+    "price_interior_list_usd": 3530,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "P4.1": {
     "article": "P4.1",
@@ -3243,8 +3243,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 1725,
-    "price_exterior_usd": 2088,
+    "price_interior_usd": 1771,
+    "price_exterior_usd": 2143,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3269,14 +3269,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 1725,
-    "price_exterior_final_usd": 2088,
-    "price_exterior_list_usd": 1898,
+    "price_interior_final_usd": 1771,
+    "price_exterior_final_usd": 2143,
+    "price_exterior_list_usd": 1948,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 1725,
+    "price_interior_list_usd": 1771,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "B2.4": {
     "article": "B2.4",
@@ -3497,8 +3497,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 8941,
-    "price_exterior_usd": 10819,
+    "price_interior_usd": 9080,
+    "price_exterior_usd": 10987,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3523,14 +3523,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 8941,
-    "price_exterior_final_usd": 10819,
-    "price_exterior_list_usd": 9835,
+    "price_interior_final_usd": 9080,
+    "price_exterior_final_usd": 10987,
+    "price_exterior_list_usd": 9988,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 8941,
+    "price_interior_list_usd": 9080,
     "price_int_pct": 100,
-    "updated_at": "2026-10-22T19:04:46.150Z",
-    "price_updated_at": "2026-10-22T19:04:46.150Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "F1": {
     "article": "F1",
@@ -3755,8 +3755,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 8734,
-    "price_exterior_usd": 10568,
+    "price_interior_usd": 9142,
+    "price_exterior_usd": 11062,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3773,13 +3773,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 8734,
-    "price_exterior_final_usd": 10568,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 8734,
+    "price_interior_final_usd": 9142,
+    "price_exterior_final_usd": 11062,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 9142,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 9607,
+    "price_exterior_list_usd": 10056,
     "price_ext_pct": 110
   },
   "GI-6": {
@@ -3807,8 +3807,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 9974,
-    "price_exterior_usd": 12068,
+    "price_interior_usd": 10032,
+    "price_exterior_usd": 12139,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3832,14 +3832,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 9974,
-    "price_exterior_final_usd": 12068,
-    "price_interior_list_usd": 9974,
+    "price_interior_final_usd": 10032,
+    "price_exterior_final_usd": 12139,
+    "price_interior_list_usd": 10032,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 10971,
+    "price_exterior_list_usd": 11035,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S3.2": {
     "article": "S3.2",
@@ -3915,8 +3915,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 2179,
-    "price_exterior_usd": 2637,
+    "price_interior_usd": 2218,
+    "price_exterior_usd": 2684,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3933,14 +3933,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 2179,
-    "price_exterior_final_usd": 2637,
-    "price_interior_list_usd": 2179,
+    "price_interior_final_usd": 2218,
+    "price_exterior_final_usd": 2684,
+    "price_interior_list_usd": 2218,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 2397,
+    "price_exterior_list_usd": 2440,
     "price_ext_pct": 110,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "W2.1": {
     "article": "W2.1",
@@ -3967,8 +3967,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 19956,
-    "price_exterior_usd": 24146,
+    "price_interior_usd": 20324,
+    "price_exterior_usd": 24592,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -3985,14 +3985,14 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 19956,
-    "price_exterior_final_usd": 24146,
-    "price_exterior_list_usd": 21951,
+    "price_interior_final_usd": 20324,
+    "price_exterior_final_usd": 24592,
+    "price_exterior_list_usd": 22356,
     "price_ext_pct": 110,
-    "price_interior_list_usd": 19956,
+    "price_interior_list_usd": 20324,
     "price_int_pct": 100,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z"
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z"
   },
   "S2.35": {
     "article": "S2.35",
@@ -4019,8 +4019,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 3453,
-    "price_exterior_usd": 4178,
+    "price_interior_usd": 3545,
+    "price_exterior_usd": 4289,
     "visible": true,
     "ribbon": null,
     "images": [
@@ -4045,13 +4045,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 3453,
-    "price_exterior_final_usd": 4178,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 3453,
+    "price_interior_final_usd": 3545,
+    "price_exterior_final_usd": 4289,
+    "updated_at": "2026-12-07T07:35:23.399Z",
+    "price_updated_at": "2026-12-07T07:35:23.399Z",
+    "price_interior_list_usd": 3545,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 3798,
+    "price_exterior_list_usd": 3899,
     "price_ext_pct": 110
   },
   "P2": {
@@ -4175,8 +4175,8 @@
       "exterior",
       "interior"
     ],
-    "price_interior_usd": 10558,
-    "price_exterior_usd": 12774,
+    "price_interior_usd": 10793,
+    "price_exterior_usd": 13059,
     "visible": true,
     "ribbon": "права защищены",
     "images": [
@@ -4199,13 +4199,13 @@
     "discount_int_qty": 0,
     "discount_ext_pct": 0,
     "discount_ext_qty": 0,
-    "price_interior_final_usd": 10558,
-    "price_exterior_final_usd": 12774,
-    "updated_at": "2026-11-16T08:42:42.804Z",
-    "price_updated_at": "2026-11-16T08:42:42.804Z",
-    "price_interior_list_usd": 10558,
+    "price_interior_final_usd": 10793,
+    "price_exterior_final_usd": 13059,
+    "updated_at": "2026-12-07T07:35:23.400Z",
+    "price_updated_at": "2026-12-07T07:35:23.400Z",
+    "price_interior_list_usd": 10793,
     "price_int_pct": 100,
-    "price_exterior_list_usd": 11613,
+    "price_exterior_list_usd": 11872,
     "price_ext_pct": 110
   }
 }
