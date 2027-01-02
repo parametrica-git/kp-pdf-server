@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T23:50:38.673Z",
-  "count": 149,
+  "updated": "2027-01-02T06:17:02.202Z",
+  "count": 150,
   "items": [
     {
       "at": "2026-11-07T03:56:22.493Z",
@@ -895,6 +895,12 @@
       "source": "price-guard",
       "level": "warn",
       "text": "### Сторож цен — 2027-01-01T23:32 UTC\n\n- Wix: 65 из 65 как в хабе\n- .biz/.uk: расходилось (parametrica.biz — данные сайта: 65; parametrica.biz — карточки /benches/ (JSON-LD): 65; parametrica.uk — данные сайта: 65; parametrica.uk — карточки /benches/ (JSON-LD): 65; фид Google .biz (сайт /gmc-biz.xml): 64) → воркер выложен заново\n- parametrica.biz — данные сайта: 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.biz — карточки /benches/ (JSON-LD): 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.uk — данные сайта: 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.uk — карточки /benches/ (JSON-LD): 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.kz — data/products.json: 65 из 65\n- КП-генератор (kp.parametrica.kz): 65 из 65\n- фид Google .biz (сайт /gmc-biz.xml): 0 из 64 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- фид Google хаба (site=biz): 65 из 65\n- фид Google Wix (/gmc-org.xml): 65 из 65"
+    },
+    {
+      "at": "2027-01-02T06:16:17.196Z",
+      "source": "price-guard",
+      "level": "warn",
+      "text": "### Сторож цен — 2027-01-02T05:59 UTC\n\n- Wix: 65 из 65 как в хабе\n- .biz/.uk: расходилось (parametrica.biz — данные сайта: 65; parametrica.biz — карточки /benches/ (JSON-LD): 65; parametrica.uk — данные сайта: 65; parametrica.uk — карточки /benches/ (JSON-LD): 65; фид Google .biz (сайт /gmc-biz.xml): 64) → воркер выложен заново\n- parametrica.biz — данные сайта: 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.biz — карточки /benches/ (JSON-LD): 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.uk — данные сайта: 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.uk — карточки /benches/ (JSON-LD): 0 из 65 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- parametrica.kz — data/products.json: 65 из 65\n- КП-генератор (kp.parametrica.kz): 65 из 65\n- фид Google .biz (сайт /gmc-biz.xml): 0 из 64 — НЕ сходится: Gi-3.53, P4.6, W2.12, FL1.235, P4.3, Wi-F, Wi-8, Gi-5.25\n- фид Google хаба (site=biz): 65 из 65\n- фид Google Wix (/gmc-org.xml): 65 из 65"
     }
   ]
 }
